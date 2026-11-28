@@ -5,7 +5,7 @@
 <p align="center">
 <a href="https://linkedin.com/in/ricardo-alvarez-23261735">LinkedIn</a> ·
 <a href="https://www.instagram.com/dev.richt/">Instagram</a> ·
-<a href="mailto:ricardoantonio3660@gmail.com">Contacto profesional</a>
+<a href="mailto:ralvarez3660@icloud.com">Contacto profesional</a>
 </p>
 
 ## Perfil profesional
