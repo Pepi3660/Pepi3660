@@ -44,56 +44,59 @@ Especializado en desarrollo multiplataforma con Flutter y Android nativo, con ex
 
 ### Desarrollo móvil — Especialización principal
 
-<p><img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,java" alt="Flutter, Dart, Kotlin y Java" /></p>
+<p><img src="https://skillicons.dev/icons?i=flutter" alt="Flutter" title="Flutter" width="48" height="48" /> &nbsp; <img src="https://skillicons.dev/icons?i=dart" alt="Dart" title="Dart" width="48" height="48" /> &nbsp; <img src="https://skillicons.dev/icons?i=kotlin" alt="Kotlin" title="Kotlin" width="48" height="48" /> &nbsp; <img src="https://skillicons.dev/icons?i=java" alt="Java" title="Java" width="48" height="48" /></p>
 
 ### Desarrollo web — Experiencia complementaria
 
-<p><img src="https://skillicons.dev/icons?i=js,cs,python,php" alt="JavaScript, C#, Python y PHP" /></p>
+<p><img src="https://skillicons.dev/icons?i=js" alt="JavaScript" title="JavaScript" width="48" height="48" /> &nbsp; <img src="https://skillicons.dev/icons?i=cs" alt="C#" title="C#" width="48" height="48" /> &nbsp; <img src="https://skillicons.dev/icons?i=python" alt="Python" title="Python" width="48" height="48" /> &nbsp; <img src="https://skillicons.dev/icons?i=php" alt="PHP" title="PHP" width="48" height="48" /></p>
 
 ### Integración de servicios
 
-<p><img src="https://skillicons.dev/icons?i=postman" alt="Postman" /> &nbsp; <img src="./assets/icons/apidog.svg" alt="Apidog" title="Apidog" width="48" height="48" /></p>
+<p><img src="https://skillicons.dev/icons?i=postman" alt="Postman" title="Postman" width="48" height="48" /> &nbsp; <img src="./assets/icons/apidog.svg" alt="Apidog" title="Apidog" width="48" height="48" /></p>
 
 REST APIs · Microservicios
 
 ### Automatización de procesos
 
-<p><img src="https://api.iconify.design/simple-icons/n8n.svg?color=%23EA4B71" alt="n8n" title="n8n" width="48" height="48" /></p>
+<p><img src="https://play-lh.googleusercontent.com/NIYvBq4mqSvkoYyObM_bJL5c_q5yrmBLQKBGXn-tlidUYkoz2vnGwS0wWz6Knl4lJ54NWjzFwbrRp1vNfBaG" alt="n8n" title="n8n" width="48" height="48" /></p>
 
 Automatización de flujos de trabajo e integración de servicios.
 
 ### Calidad de software
 
-<p><img src="https://raw.githubusercontent.com/mobile-dev-inc/Maestro/main/logo.png" alt="Maestro" title="Maestro" width="110" height="48" /> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/selenium/selenium-original.svg" alt="Selenium" title="Selenium" width="48" height="48" /> &nbsp; <img src="https://skillicons.dev/icons?i=python" alt="Python" /></p>
+<p><img src="https://raw.githubusercontent.com/mobile-dev-inc/Maestro/main/logo.png" alt="Maestro" title="Maestro" width="110" height="48" /> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/selenium/selenium-original.svg" alt="Selenium" title="Selenium" width="48" height="48" /> &nbsp; <img src="https://skillicons.dev/icons?i=python" alt="Python" title="Python" width="48" height="48" /></p>
 
 Pruebas funcionales · E2E · Regresión · Estrés
 
 ### Distribución y observabilidad móvil
 
-<p><img src="https://skillicons.dev/icons?i=firebase" alt="Firebase" /> &nbsp; <img src="https://api.iconify.design/logos/google-analytics.svg" alt="Google Analytics" title="Google Analytics" width="48" height="48" /> &nbsp; <img src="https://firebase.google.com/static/images/products/icons/run_crashlytics.svg" alt="Firebase Crashlytics" title="Firebase Crashlytics" width="48" height="48" /></p>
+<p><img src="https://skillicons.dev/icons?i=firebase" alt="Firebase" title="Firebase" width="48" height="48" /> &nbsp; <img src="https://api.iconify.design/logos/google-analytics.svg" alt="Google Analytics" title="Google Analytics" width="48" height="48" /> &nbsp; <img src="https://firebase.google.com/static/images/products/icons/run_crashlytics.svg" alt="Firebase Crashlytics" title="Firebase Crashlytics" width="48" height="48" /></p>
 
 ### Entornos de desarrollo
 
-<p><img src="https://skillicons.dev/icons?i=androidstudio" alt="Android Studio" /> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/xcode/xcode-original.svg" alt="Xcode" title="Xcode" width="48" height="48" /> &nbsp; <img src="https://skillicons.dev/icons?i=visualstudio,vscode" alt="Visual Studio y Visual Studio Code" /></p>
+<p><img src="https://skillicons.dev/icons?i=androidstudio" alt="Android Studio" title="Android Studio" width="48" height="48" /> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/xcode/xcode-original.svg" alt="Xcode" title="Xcode" width="48" height="48" /> &nbsp; <img src="https://skillicons.dev/icons?i=visualstudio" alt="Visual Studio" title="Visual Studio" width="48" height="48" /> &nbsp; <img src="https://skillicons.dev/icons?i=vscode" alt="Visual Studio Code" title="Visual Studio Code" width="48" height="48" /></p>
 
 ### Control de versiones e infraestructura
 
-<p><img src="https://skillicons.dev/icons?i=git,github,gitlab,docker" alt="Git, GitHub, GitLab y Docker" /> &nbsp; <img src="https://git-fork.com/images/logo.png" alt="Fork" title="Fork" width="48" height="48" /></p>
+<p><img src="https://skillicons.dev/icons?i=git" alt="Git" title="Git" width="48" height="48" /> &nbsp; <img src="https://skillicons.dev/icons?i=github" alt="GitHub" title="GitHub" width="48" height="48" /> &nbsp; <img src="https://skillicons.dev/icons?i=gitlab" alt="GitLab" title="GitLab" width="48" height="48" /> &nbsp; <img src="https://skillicons.dev/icons?i=docker" alt="Docker" title="Docker" width="48" height="48" /> &nbsp; <img src="https://git-fork.com/images/logo.png" alt="Fork" title="Fork" width="48" height="48" /></p>
 
+### Gestión y planificación
+
+<p><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-original.svg" alt="Trello" title="Trello" width="48" height="48" /> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" alt="Jira" title="Jira" width="48" height="48" /></p>
 
 ### Bases de datos
 
-<p><img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" /> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL Server" title="SQL Server" width="48" height="48" /></p>
+<p><img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" title="PostgreSQL" width="48" height="48" /> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL Server" title="SQL Server" width="48" height="48" /></p>
 
 ### Experiencia de usuario y prototipado
 
-<p><img src="https://skillicons.dev/icons?i=figma" alt="Figma" /> &nbsp; <img src="https://api.iconify.design/material-icon-theme/drawio.svg" alt="draw.io" title="draw.io" width="48" height="48" /></p>
+<p><img src="https://skillicons.dev/icons?i=figma" alt="Figma" title="Figma" width="48" height="48" /> &nbsp; <img src="https://api.iconify.design/material-icon-theme/drawio.svg" alt="draw.io" title="draw.io" width="48" height="48" /></p>
 
 Evaluación UX/UI · Prototipado de interfaces · Diseño de flujos de usuario y diagramación
 
 ## Proyectos destacados
 
-<h3><img src="./assets/icons/mifama.svg" alt="Mi FAMA" width="36" height="36" /> MiFama</h3>
+<h3><img src="./assets/icons/mifama.svg" alt="Mi FAMA" width="36" height="36" title="Mi FAMA" /> MiFama</h3>
 
 **Mobile Development Contributor**
 
@@ -101,7 +104,7 @@ Aplicación móvil orientada a facilitar el acceso a servicios financieros digit
 
 Participo en el desarrollo, mantenimiento y evolución del producto, contribuyendo a su modernización tecnológica y experiencia de usuario.
 
-<h3><img src="./assets/icons/yosoy.svg" alt="YoSoy" width="36" height="36" /> YoSoy</h3>
+<h3><img src="./assets/icons/yosoy.svg" alt="YoSoy" width="36" height="36" title="YoSoy" /> YoSoy</h3>
 
 **Team Lead & Mobile Developer**
 
