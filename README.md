@@ -90,9 +90,11 @@ Evaluación UX/UI · Prototipado de interfaces · Diseño de flujos de usuario
 
 ### MiFama
 
-Aplicación móvil de servicios financieros orientada al cliente. Participo en el desarrollo, mantenimiento y evolución del producto, integración de servicios y migración tecnológica para Android e iOS.
+**Mobile Development Contributor**
 
-**Tecnologías:** Flutter · Dart · REST APIs.
+Aplicación móvil orientada a facilitar el acceso a servicios financieros digitales.
+
+Participo en el desarrollo, mantenimiento y evolución del producto, contribuyendo a su modernización tecnológica y experiencia de usuario.
 
 ### YoSoy
 
@@ -100,13 +102,11 @@ Aplicación móvil de servicios financieros orientada al cliente. Participo en e
 
 Aplicación móvil orientada al acompañamiento integral de las mujeres durante las distintas etapas de su vida, mediante una experiencia digital personalizada y centrada en sus necesidades.
 
-Lidero el equipo de desarrollo y participo activamente en la evolución tecnológica del producto, su modernización y mejora de la experiencia de usuario. Presentación y lanzamiento previstos para enero de 2027.
+Lidero el equipo de desarrollo y participo activamente en la evolución del producto, su modernización y mejora continua.
 
-**Tecnologías:** Flutter · Dart · Android · iOS.
+Presentación y lanzamiento previstos para enero de 2027.
 
-[Instagram oficial de YoSoy](https://www.instagram.com/yosoy_026/)
-
-**Colaboración en el equipo:** [@WalterJiron](https://github.com/WalterJiron).
+[Instagram oficial](https://www.instagram.com/yosoy_026/) · [Colaborador: @WalterJiron](https://github.com/WalterJiron)
 
 ## Colaboraciones
 
