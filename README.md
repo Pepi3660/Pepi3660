@@ -4,6 +4,7 @@
 <p align="center">Managua, Nicaragua</p>
 <p align="center">
 <a href="https://linkedin.com/in/ricardo-alvarez-23261735">LinkedIn</a> ·
+<a href="https://www.instagram.com/dev.richt/">Instagram</a> ·
 <a href="mailto:ricardoantonio3660@gmail.com">Contacto profesional</a>
 </p>
 
@@ -77,7 +78,7 @@ Pruebas funcionales · E2E · Regresión · Estrés
 
 ### Control de versiones e infraestructura
 
-<p><img src="https://skillicons.dev/icons?i=git,github,gitlab,docker" alt="Git, GitHub, GitLab y Docker" /></p>
+<p><img src="https://skillicons.dev/icons?i=git,github,gitlab,docker" alt="Git, GitHub, GitLab y Docker" /> &nbsp; <img src="https://git-fork.com/images/logo.png" alt="Fork" title="Fork" width="48" height="48" /></p>
 
 CI/CD
 
