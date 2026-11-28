@@ -64,7 +64,7 @@ Automatización de flujos de trabajo e integración de servicios.
 
 ### Calidad de software
 
-<p><img src="https://raw.githubusercontent.com/mobile-dev-inc/Maestro/main/logo.png" alt="Maestro" title="Maestro" width="110" height="48" /> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/selenium/selenium-original.svg" alt="Selenium" title="Selenium" width="48" height="48" /> &nbsp; <img src="https://skillicons.dev/icons?i=python" alt="Python" title="Python" width="48" height="48" /></p>
+<p><img src="./assets/icons/maestro.svg" alt="Maestro" title="Maestro" width="48" height="48" /> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/selenium/selenium-original.svg" alt="Selenium" title="Selenium" width="48" height="48" /> &nbsp; <img src="https://skillicons.dev/icons?i=python" alt="Python" title="Python" width="48" height="48" /></p>
 
 Pruebas funcionales · E2E · Regresión · Estrés
 
