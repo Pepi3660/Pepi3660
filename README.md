@@ -1,156 +1,124 @@
-<h1 align="center">👋 Hola, soy Ricardo Álvarez</h1>
-
-<img align="right" width=300px alt="Unicorn" src="https://c.tenor.com/GN73MKBawZYAAAAi/busy-cute.gif" />
-
-<h3 align="center">
-QA Automation Engineer | FullStack Developer | Mobile Developer
-</h3>
-
+<h1 align="center">Ricardo Álvarez</h1>
+<p align="center"><strong>Mobile Software Developer</strong></p>
+<p align="center">Flutter · Native Android · Software Quality Engineering</p>
+<p align="center">Managua, Nicaragua</p>
 <p align="center">
-📍 Managua, Nicaragua <br>
-💻 Ingeniero de Sistemas | Automatización | Desarrollo Web & Mobile
+<a href="https://linkedin.com/in/ricardo-alvarez-23261735">LinkedIn</a> ·
+<a href="https://www.instagram.com/dev.richt/">Instagram</a> ·
+<a href="mailto:ricardoantonio3660@gmail.com">Contacto profesional</a>
 </p>
 
-<p align="center">
-<a href="https://linkedin.com/in/ricardo-alvarez-23261735">LinkedIn</a> •
-<a href="mailto:ricardoantonio3660@gmail.com">Email</a>
-</p>
+## Perfil profesional
 
-<hr>
+<img align="right" width="180" alt="Osito escribiendo en una computadora" title="Osito programador" src="https://c.tenor.com/GN73MKBawZYAAAAi/busy-cute.gif" />
 
-<h2>🚀 Sobre mí</h2>
+Profesional de ingeniería de sistemas enfocado en el desarrollo de aplicaciones móviles para Android e iOS, con experiencia en aseguramiento de la calidad de software y soluciones tecnológicas para el sector financiero.
 
-<p>
-Ingeniero de Sistemas con experiencia en <b>QA, automatización de pruebas y desarrollo de software</b>.
-Actualmente QA Engineer en <b>FAMA S.A.</b>, donde impulsé la implementación de
-<b>automatización de pruebas móviles con Maestro</b> para fortalecer los procesos de validación
-y mejorar la calidad del software.
-</p>
+Especializado en desarrollo multiplataforma con Flutter y Android nativo, con experiencia complementaria en integración de servicios, automatización de pruebas, distribución y monitoreo de aplicaciones móviles.
 
-<p>
-Tengo experiencia en desarrollo <b>web, mobile y backend</b>, además de automatización
-de flujos con <b>n8n e integración de IA</b>.
-</p>
+## Experiencia profesional
 
-<p>
-También fui <b>mentor universitario durante 4 años en programación y bases de datos</b>,
-apoyando a estudiantes en desarrollo de software y pensamiento lógico.
-</p>
+### Mobile Software Developer — Sector financiero
 
-<hr>
-<h2>🛠 Tecnologías</h2>
+- Desarrollo y mantenimiento de aplicaciones multiplataforma con Flutter y Dart.
+- Experiencia en desarrollo Android nativo con Kotlin y Java.
+- Participación en procesos de migración y evolución de aplicaciones para Android e iOS.
+- Integración y validación de APIs REST con Postman y Apidog.
+- Colaboración en soluciones financieras y corporativas.
+- Integración de servicios bajo arquitecturas de microservicios.
+- Control de versiones con GitLab, distribución de versiones de prueba con Firebase y monitoreo mediante Google Analytics y Firebase Crashlytics.
 
-<h3>Lenguajes</h3>
+### Quality Assurance
 
-<p>
-<img src="https://skillicons.dev/icons?i=js,ts,python,java,cs,php,dart,kotlin" />
-</p>
+- Diseño y ejecución de pruebas funcionales, de regresión, end-to-end y de estrés.
+- Automatización de pruebas web con Selenium y Python.
+- Implementación de Maestro para automatización de pruebas móviles.
+- Validación de APIs mediante Postman.
+- Participación en prácticas de integración continua y despliegue de software (CI/CD).
+- Validación funcional de soluciones financieras en procesos de crédito, pagos, remesas y cumplimiento normativo, incluyendo prevención de lavado de dinero y financiamiento del terrorismo.
 
-<h3>Desarrollo</h3>
+### Experiencia complementaria
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,flutter,django,androidstudio" />
-</p>
+- Desarrollo web Full Stack freelance: aplicaciones web, integración de APIs y optimización de interfaces.
+- Mentoría universitaria en algoritmos, programación, bases de datos y gestión de proyectos.
 
-<h3>QA y Automatización</h3>
+## Stack tecnológico
 
-<p>
-Selenium • Maestro • Test Automation • Manual Testing
-</p>
+### Desarrollo móvil — Especialización principal
 
-<h3>Herramientas</h3>
+<p><img src="https://skillicons.dev/icons?i=flutter" alt="Flutter" title="Flutter" width="48" height="48" /> &nbsp; <img src="https://skillicons.dev/icons?i=dart" alt="Dart" title="Dart" width="48" height="48" /> &nbsp; <img src="https://skillicons.dev/icons?i=kotlin" alt="Kotlin" title="Kotlin" width="48" height="48" /> &nbsp; <img src="https://skillicons.dev/icons?i=java" alt="Java" title="Java" width="48" height="48" /></p>
 
-<p>
-<img src="https://skillicons.dev/icons?i=docker,git,postman,vscode,figma" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" width="40"/>
-</p>
+### Desarrollo web — Experiencia complementaria
 
-<p>
-Docker • Git • Postman • Visual Studio Code • Visual Studio • n8n • Figma
-</p>
+<p><img src="https://skillicons.dev/icons?i=js" alt="JavaScript" title="JavaScript" width="48" height="48" /> &nbsp; <img src="https://skillicons.dev/icons?i=cs" alt="C#" title="C#" width="48" height="48" /> &nbsp; <img src="https://skillicons.dev/icons?i=python" alt="Python" title="Python" width="48" height="48" /> &nbsp; <img src="https://skillicons.dev/icons?i=php" alt="PHP" title="PHP" width="48" height="48" /></p>
 
-<h3>Bases de Datos</h3>
+### Integración de servicios
 
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,postgres" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="40"/>
-</p>
+<p><img src="https://skillicons.dev/icons?i=postman" alt="Postman" title="Postman" width="48" height="48" /> &nbsp; <img src="./assets/icons/apidog.svg" alt="Apidog" title="Apidog" width="48" height="48" /></p>
 
-<p>
-MySQL • PostgreSQL • SQL Server
-</p>
-<hr>
+REST APIs · Microservicios
 
-<h2>💼 Experiencia</h2>
+### Automatización de procesos
 
-<h3>QA Engineer — FAMA S.A.</h3>
+<p><img src="https://play-lh.googleusercontent.com/NIYvBq4mqSvkoYyObM_bJL5c_q5yrmBLQKBGXn-tlidUYkoz2vnGwS0wWz6Knl4lJ54NWjzFwbrRp1vNfBaG" alt="n8n" title="n8n" width="48" height="48" /></p>
 
-<ul>
-<li>Automatización de pruebas móviles utilizando <b>Maestro</b>.</li>
-<li>Implementación de prácticas <b>CI/CD</b> para mejorar procesos de testing.</li>
-<li>Diseño y ejecución de pruebas funcionales y de regresión.</li>
-<li>Mejora de los procesos de QA dentro del equipo.</li>
-</ul>
+Automatización de flujos de trabajo e integración de servicios.
 
-<h3>FullStack Developer (Freelance) — NextSite Inc</h3>
+### Calidad de software
 
-<ul>
-<li>Desarrollo y mantenimiento de aplicaciones web.</li>
-<li>Integración de APIs y optimización de interfaces.</li>
-<li>Trabajo remoto con clientes internacionales.</li>
-</ul>
+<p><img src="./assets/icons/maestro.svg" alt="Maestro" title="Maestro" width="48" height="48" /> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/selenium/selenium-original.svg" alt="Selenium" title="Selenium" width="48" height="48" /> &nbsp; <img src="https://skillicons.dev/icons?i=python" alt="Python" title="Python" width="48" height="48" /></p>
 
-<hr>
+Pruebas funcionales · E2E · Regresión · Estrés
 
-<h2>📌 Proyectos Destacados</h2>
+### Distribución y observabilidad móvil
 
-<ul>
-<li><b>BioApp</b> – Aplicación móvil desarrollada con Flutter.</li>
-<li><b>MythosApp</b> – Aplicación educativa interactiva.</li>
-<li><b>Salud Directa</b> – App móvil para gestión de información de salud.</li>
-<li><b>Fortify Force Security</b> – Proyecto innovador presentado en el Día del Programador 2024.</li>
-</ul>
+<p><img src="https://skillicons.dev/icons?i=firebase" alt="Firebase" title="Firebase" width="48" height="48" /> &nbsp; <img src="https://api.iconify.design/logos/google-analytics.svg" alt="Google Analytics" title="Google Analytics" width="48" height="48" /> &nbsp; <img src="https://firebase.google.com/static/images/products/icons/run_crashlytics.svg" alt="Firebase Crashlytics" title="Firebase Crashlytics" width="48" height="48" /></p>
 
-<hr>
+### Entornos de desarrollo
 
-<h2>📜 Certificaciones</h2>
+<p><img src="https://skillicons.dev/icons?i=androidstudio" alt="Android Studio" title="Android Studio" width="48" height="48" /> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/xcode/xcode-original.svg" alt="Xcode" title="Xcode" width="48" height="48" /> &nbsp; <img src="https://skillicons.dev/icons?i=visualstudio" alt="Visual Studio" title="Visual Studio" width="48" height="48" /> &nbsp; <img src="https://skillicons.dev/icons?i=vscode" alt="Visual Studio Code" title="Visual Studio Code" width="48" height="48" /></p>
 
-<h3>Automatización / IA</h3>
+### Control de versiones e infraestructura
 
-<ul>
-<li>Python AI Development – MIMO</li>
-<li>Creación de flujos con n8n y Agentes IA – CI Nicaragua</li>
-</ul>
+<p><img src="https://skillicons.dev/icons?i=git" alt="Git" title="Git" width="48" height="48" /> &nbsp; <img src="https://skillicons.dev/icons?i=github" alt="GitHub" title="GitHub" width="48" height="48" /> &nbsp; <img src="https://skillicons.dev/icons?i=gitlab" alt="GitLab" title="GitLab" width="48" height="48" /> &nbsp; <img src="https://skillicons.dev/icons?i=docker" alt="Docker" title="Docker" width="48" height="48" /> &nbsp; <img src="https://git-fork.com/images/logo.png" alt="Fork" title="Fork" width="48" height="48" /></p>
 
-<h3>Desarrollo de Software</h3>
+### Gestión y planificación
 
-<ul>
-<li>Python Essentials 1 & 2 – Cisco</li>
-<li>Desarrollo Web con Django – CI Nicaragua</li>
-<li>Desarrollo Backend con Java – CI Nicaragua</li>
-<li>Full-Stack Development – MIMO</li>
-</ul>
+<p><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-original.svg" alt="Trello" title="Trello" width="48" height="48" /> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" alt="Jira" title="Jira" width="48" height="48" /></p>
 
-<h3>Metodologías y Producto</h3>
+### Bases de datos
 
-<ul>
-<li>UX Design – CI Nicaragua</li>
-<li>Marcos de Trabajo Ágiles – CI Nicaragua</li>
-</ul>
+<p><img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" title="PostgreSQL" width="48" height="48" /> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL Server" title="SQL Server" width="48" height="48" /></p>
 
-<hr>
+### Experiencia de usuario y prototipado
 
-<h2>📚 Actualmente aprendiendo</h2>
+<p><img src="https://skillicons.dev/icons?i=figma" alt="Figma" title="Figma" width="48" height="48" /> &nbsp; <img src="https://api.iconify.design/material-icon-theme/drawio.svg" alt="draw.io" title="draw.io" width="48" height="48" /></p>
 
-<ul>
-<li>Automatización avanzada de pruebas</li>
-<li>Integración de IA con n8n</li>
-<li>UX para productos digitales</li>
-<li>Arquitecturas backend escalables</li>
-</ul>
+Evaluación UX/UI · Prototipado de interfaces · Diseño de flujos de usuario y diagramación
 
-<hr>
+## Proyectos destacados
 
-<p align="center">
-⭐ Abierto a colaborar en proyectos de <b>QA Automation, desarrollo web, mobile o automatización con IA</b>.
-</p>
+<h3><img src="./assets/icons/mifama.svg" alt="Mi FAMA" width="36" height="36" title="Mi FAMA" /> MiFama</h3>
+
+**Mobile Development Contributor**
+
+Aplicación móvil orientada a facilitar el acceso a servicios financieros digitales.
+
+Participo en el desarrollo, mantenimiento y evolución del producto, contribuyendo a su modernización tecnológica y experiencia de usuario.
+
+<h3><img src="./assets/icons/yosoy.svg" alt="YoSoy" width="36" height="36" title="YoSoy" /> YoSoy</h3>
+
+**Team Lead & Mobile Developer**
+
+Aplicación móvil orientada al acompañamiento integral de las mujeres durante las distintas etapas de su vida, mediante una experiencia digital personalizada y centrada en sus necesidades.
+
+Lidero el equipo de desarrollo y participo activamente en la evolución del producto, su modernización y mejora continua.
+
+Presentación y lanzamiento previstos para enero de 2027.
+
+[Instagram oficial](https://www.instagram.com/yosoy_026/) · [Colaborador: @WalterJiron](https://github.com/WalterJiron)
+
+## Innovación y aprendizaje continuo
+
+Participo en iniciativas de innovación y colaboración tecnológica, incluyendo Hackathon Nicaragua, Rally Latinoamericano y actividades de la Red Nacional de Nicaragua, con el propósito de fortalecer mis competencias técnicas, trabajar en equipo y mantenerme actualizado sobre las tendencias del sector.
+
