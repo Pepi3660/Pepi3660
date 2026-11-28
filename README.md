@@ -1,156 +1,88 @@
-<h1 align="center">👋 Hola, soy Ricardo Álvarez</h1>
-
-<img align="right" width=300px alt="Unicorn" src="https://c.tenor.com/GN73MKBawZYAAAAi/busy-cute.gif" />
-
-<h3 align="center">
-QA Automation Engineer | FullStack Developer | Mobile Developer
-</h3>
-
+<h1 align="center">Ricardo Álvarez</h1>
+<p align="center"><strong>Software Developer · QA Automation Engineer · Technology Consultant</strong></p>
+<p align="center">Managua, Nicaragua · Colaboración remota</p>
 <p align="center">
-📍 Managua, Nicaragua <br>
-💻 Ingeniero de Sistemas | Automatización | Desarrollo Web & Mobile
+<a href="https://linkedin.com/in/ricardo-alvarez-23261735">LinkedIn</a> ·
+<a href="mailto:ricardoantonio3660@gmail.com">Contacto profesional</a>
 </p>
 
-<p align="center">
-<a href="https://linkedin.com/in/ricardo-alvarez-23261735">LinkedIn</a> •
-<a href="mailto:ricardoantonio3660@gmail.com">Email</a>
-</p>
+## Sobre mí
 
-<hr>
+Profesional de ingeniería de sistemas especializado en desarrollo de software, aplicaciones móviles y aseguramiento de la calidad. Combino ingeniería, automatización y experiencia de usuario para construir soluciones digitales mantenibles, confiables y orientadas a necesidades reales.
 
-<h2>🚀 Sobre mí</h2>
+Cuento con experiencia en QA funcional y automatizado, desarrollo web Full Stack, Android nativo y Flutter, así como integración de APIs y automatización de procesos.
+
+## Servicios profesionales
+
+| Servicio | Soluciones |
+| --- | --- |
+| Desarrollo web | Landing pages, sitios corporativos, sistemas de gestión y aplicaciones web |
+| Desarrollo móvil | Aplicaciones Android e iOS con Flutter y desarrollo Android nativo |
+| QA y automatización | Pruebas funcionales, regresión, E2E y evaluación de calidad |
+| Integraciones | APIs REST, automatización de flujos e integración de servicios |
+| Consultoría tecnológica | Evaluación de soluciones existentes, prototipado y mejora de procesos |
+| Mentoría | Programación, bases de datos y buenas prácticas de desarrollo |
+
+¿Tienes un proyecto? [Conversemos sobre tus necesidades](mailto:ricardoantonio3660@gmail.com).
+
+## Proyectos seleccionados
+
+| Proyecto | Descripción | Tecnologías |
+| --- | --- | --- |
+| [Attendance Control System](https://github.com/Pepi3660/ATTENDANCE-CONTROL-UNHJSM) | Gestión académica, asistencia por QR, roles y reportes PDF/CSV | ASP.NET Core, EF Core, SQL Server |
+| [MythosApp](https://github.com/Pepi3660/MythosApp) | Aplicación educativa y cultural con contenido colaborativo y geolocalización | Flutter, Dart, Firebase |
+| [Project Django CI](https://github.com/Pepi3660/Project_Django_CI) | Base de desarrollo colaborativo con flujo de ramas e integración continua | Python, Django, Git |
+| [Fortify Force](https://github.com/Pepi3660/FortifyForce) | Proyecto presentado en el Día del Programador 2024 | Proyecto de innovación |
+
+Otros proyectos de mi trayectoria incluyen BioApp y Salud Directa.
+
+## Experiencia profesional
+
+**FAMA S.A. — Calidad de software y desarrollo móvil**
+
+- Diseño y ejecución de pruebas funcionales y de regresión.
+- Automatización de pruebas móviles con Maestro y prácticas de CI/CD.
+- Desarrollo Android nativo con Kotlin/Java y aplicaciones multiplataforma con Flutter.
+
+**NextSite Inc — Full Stack Developer (Freelance)**
+
+- Desarrollo y mantenimiento de aplicaciones web.
+- Integración de APIs, optimización de interfaces y colaboración remota.
+
+**Mentoría universitaria**
+
+- Cuatro años de acompañamiento en programación, bases de datos y pensamiento lógico.
+
+## Stack tecnológico
+
+**Mobile:** Flutter · Dart · Kotlin · Java · Android Studio
+
+**Web y backend:** JavaScript · TypeScript · React · Python · Django · C# · ASP.NET Core · PHP
+
+**QA y automatización:** Maestro · Selenium · Postman · Pruebas manuales y E2E · n8n
+
+**Datos e infraestructura:** SQL Server · PostgreSQL · MySQL · Docker · Git · CI/CD
 
 <p>
-Ingeniero de Sistemas con experiencia en <b>QA, automatización de pruebas y desarrollo de software</b>.
-Actualmente QA Engineer en <b>FAMA S.A.</b>, donde impulsé la implementación de
-<b>automatización de pruebas móviles con Maestro</b> para fortalecer los procesos de validación
-y mejorar la calidad del software.
+<img alt="Tecnologías de desarrollo" src="https://skillicons.dev/icons?i=flutter,dart,kotlin,java,js,ts,react,python,django,cs,dotnet,git,docker,postgres,mysql,postman,figma&perline=9" />
 </p>
 
-<p>
-Tengo experiencia en desarrollo <b>web, mobile y backend</b>, además de automatización
-de flujos con <b>n8n e integración de IA</b>.
-</p>
+## Formación y certificaciones
 
-<p>
-También fui <b>mentor universitario durante 4 años en programación y bases de datos</b>,
-apoyando a estudiantes en desarrollo de software y pensamiento lógico.
-</p>
+- Python AI Development — MIMO
+- Full-Stack Development — MIMO
+- Python Essentials 1 & 2 — Cisco
+- Desarrollo Web con Django — CI Nicaragua
+- Desarrollo Backend con Java — CI Nicaragua
+- UX Design — CI Nicaragua
+- Marcos de Trabajo Ágiles — CI Nicaragua
+- Creación de flujos con n8n y Agentes IA — CI Nicaragua
 
-<hr>
-<h2>🛠 Tecnologías</h2>
+## Enfoque de trabajo
 
-<h3>Lenguajes</h3>
+Análisis de necesidades → Diseño de solución → Desarrollo → Validación de calidad → Entrega y evolución.
 
-<p>
-<img src="https://skillicons.dev/icons?i=js,ts,python,java,cs,php,dart,kotlin" />
-</p>
+---
 
-<h3>Desarrollo</h3>
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,flutter,django,androidstudio" />
-</p>
-
-<h3>QA y Automatización</h3>
-
-<p>
-Selenium • Maestro • Test Automation • Manual Testing
-</p>
-
-<h3>Herramientas</h3>
-
-<p>
-<img src="https://skillicons.dev/icons?i=docker,git,postman,vscode,figma" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" width="40"/>
-</p>
-
-<p>
-Docker • Git • Postman • Visual Studio Code • Visual Studio • n8n • Figma
-</p>
-
-<h3>Bases de Datos</h3>
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,postgres" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="40"/>
-</p>
-
-<p>
-MySQL • PostgreSQL • SQL Server
-</p>
-<hr>
-
-<h2>💼 Experiencia</h2>
-
-<h3>QA Engineer — FAMA S.A.</h3>
-
-<ul>
-<li>Automatización de pruebas móviles utilizando <b>Maestro</b>.</li>
-<li>Implementación de prácticas <b>CI/CD</b> para mejorar procesos de testing.</li>
-<li>Diseño y ejecución de pruebas funcionales y de regresión.</li>
-<li>Mejora de los procesos de QA dentro del equipo.</li>
-</ul>
-
-<h3>FullStack Developer (Freelance) — NextSite Inc</h3>
-
-<ul>
-<li>Desarrollo y mantenimiento de aplicaciones web.</li>
-<li>Integración de APIs y optimización de interfaces.</li>
-<li>Trabajo remoto con clientes internacionales.</li>
-</ul>
-
-<hr>
-
-<h2>📌 Proyectos Destacados</h2>
-
-<ul>
-<li><b>BioApp</b> – Aplicación móvil desarrollada con Flutter.</li>
-<li><b>MythosApp</b> – Aplicación educativa interactiva.</li>
-<li><b>Salud Directa</b> – App móvil para gestión de información de salud.</li>
-<li><b>Fortify Force Security</b> – Proyecto innovador presentado en el Día del Programador 2024.</li>
-</ul>
-
-<hr>
-
-<h2>📜 Certificaciones</h2>
-
-<h3>Automatización / IA</h3>
-
-<ul>
-<li>Python AI Development – MIMO</li>
-<li>Creación de flujos con n8n y Agentes IA – CI Nicaragua</li>
-</ul>
-
-<h3>Desarrollo de Software</h3>
-
-<ul>
-<li>Python Essentials 1 & 2 – Cisco</li>
-<li>Desarrollo Web con Django – CI Nicaragua</li>
-<li>Desarrollo Backend con Java – CI Nicaragua</li>
-<li>Full-Stack Development – MIMO</li>
-</ul>
-
-<h3>Metodologías y Producto</h3>
-
-<ul>
-<li>UX Design – CI Nicaragua</li>
-<li>Marcos de Trabajo Ágiles – CI Nicaragua</li>
-</ul>
-
-<hr>
-
-<h2>📚 Actualmente aprendiendo</h2>
-
-<ul>
-<li>Automatización avanzada de pruebas</li>
-<li>Integración de IA con n8n</li>
-<li>UX para productos digitales</li>
-<li>Arquitecturas backend escalables</li>
-</ul>
-
-<hr>
-
-<p align="center">
-⭐ Abierto a colaborar en proyectos de <b>QA Automation, desarrollo web, mobile o automatización con IA</b>.
-</p>
+<p align="center"><strong>Construyamos soluciones digitales que generen valor.</strong></p>
+<p align="center"><a href="mailto:ricardoantonio3660@gmail.com">Solicitar información o cotización</a></p>
