@@ -20,7 +20,7 @@ Especializado en desarrollo multiplataforma con Flutter y Android nativo, con ex
 - Desarrollo y mantenimiento de aplicaciones multiplataforma con Flutter y Dart.
 - Experiencia en desarrollo Android nativo con Kotlin y Java.
 - Participación en procesos de migración y evolución de aplicaciones para Android e iOS.
-- Integración y validación de APIs REST con Postman y herramientas de documentación.
+- Integración y validación de APIs REST con Postman y Apidog.
 - Colaboración en soluciones financieras y corporativas.
 - Integración de servicios bajo arquitecturas de microservicios.
 - Control de versiones con GitLab, distribución de versiones de prueba con Firebase y monitoreo mediante Google Analytics y Firebase Crashlytics.
@@ -43,52 +43,57 @@ Especializado en desarrollo multiplataforma con Flutter y Android nativo, con ex
 
 ### Desarrollo móvil — Especialización principal
 
-<p><img alt="Flutter, Dart, Kotlin y Java" src="https://skillicons.dev/icons?i=flutter,dart,kotlin,java" /></p>
-
-- Flutter y Dart: desarrollo multiplataforma.
-- Kotlin y Java: desarrollo Android nativo.
+<p><img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,java" alt="Flutter, Dart, Kotlin y Java" /></p>
 
 ### Desarrollo web — Experiencia complementaria
 
-<p><img alt="JavaScript, C#, Python y PHP" src="https://skillicons.dev/icons?i=js,cs,python,php" /></p>
+<p><img src="https://skillicons.dev/icons?i=js,cs,python,php" alt="JavaScript, C#, Python y PHP" /></p>
 
 ### Integración de servicios
 
-REST APIs · Microservicios · Postman · apiDoc
+<p><img src="https://skillicons.dev/icons?i=postman" alt="Postman" /> &nbsp; <img src="https://icons-api.karaztherapy.ma/api/public/svg/logos/apidog.svg" alt="Apidog" title="Apidog" width="48" height="48" /></p>
+
+REST APIs · Microservicios
 
 ### Automatización de procesos
 
-[n8n](https://n8n.io/) · Automatización de flujos de trabajo e integración de servicios.
+<p><img src="https://api.iconify.design/simple-icons/n8n.svg?color=%23EA4B71" alt="n8n" title="n8n" width="48" height="48" /></p>
+
+Automatización de flujos de trabajo e integración de servicios.
 
 ### Calidad de software
 
-Maestro · Selenium con Python · Pruebas funcionales y E2E
+<p><img src="https://raw.githubusercontent.com/mobile-dev-inc/Maestro/main/logo.png" alt="Maestro" title="Maestro" width="110" height="48" /> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/selenium/selenium-original.svg" alt="Selenium" title="Selenium" width="48" height="48" /> &nbsp; <img src="https://skillicons.dev/icons?i=python" alt="Python" /></p>
+
+Pruebas funcionales · E2E · Regresión · Estrés
 
 ### Distribución y observabilidad móvil
 
-Firebase · Google Analytics · Firebase Crashlytics
+<p><img src="https://skillicons.dev/icons?i=firebase" alt="Firebase" /> &nbsp; <img src="https://api.iconify.design/logos/google-analytics.svg" alt="Google Analytics" title="Google Analytics" width="48" height="48" /> &nbsp; <img src="https://firebase.google.com/static/images/products/icons/run_crashlytics.svg" alt="Firebase Crashlytics" title="Firebase Crashlytics" width="48" height="48" /></p>
 
-### Entornos, control de versiones e infraestructura
+### Entornos de desarrollo
 
-<p><img alt="Herramientas de desarrollo" src="https://skillicons.dev/icons?i=androidstudio,visualstudio,vscode,git,github,gitlab,docker" /></p>
+<p><img src="https://skillicons.dev/icons?i=androidstudio" alt="Android Studio" /> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/xcode/xcode-original.svg" alt="Xcode" title="Xcode" width="48" height="48" /> &nbsp; <img src="https://skillicons.dev/icons?i=visualstudio,vscode" alt="Visual Studio y Visual Studio Code" /></p>
 
-Android Studio · Xcode · Visual Studio · Visual Studio Code · Git · GitHub · GitLab · Docker · CI/CD
+### Control de versiones e infraestructura
+
+<p><img src="https://skillicons.dev/icons?i=git,github,gitlab,docker" alt="Git, GitHub, GitLab y Docker" /></p>
+
+CI/CD
 
 ### Bases de datos
 
-<p><img alt="PostgreSQL" src="https://skillicons.dev/icons?i=postgres" /> <img alt="SQL Server" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" /></p>
-
-PostgreSQL · SQL Server
+<p><img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" /> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL Server" title="SQL Server" width="48" height="48" /></p>
 
 ### Experiencia de usuario y prototipado
 
-<p><img alt="Figma" src="https://skillicons.dev/icons?i=figma" /></p>
+<p><img src="https://skillicons.dev/icons?i=figma" alt="Figma" /> &nbsp; <img src="https://api.iconify.design/material-icon-theme/drawio.svg" alt="draw.io" title="draw.io" width="48" height="48" /></p>
 
-Evaluación UX/UI · Prototipado de interfaces · Diseño de flujos de usuario
+Evaluación UX/UI · Prototipado de interfaces · Diseño de flujos de usuario y diagramación
 
 ## Proyectos destacados
 
-### MiFama
+<h3><img src="https://is4-ssl.mzstatic.com/image/thumb/Purple221/v4/8c/8c/b0/8c8cb003-31cc-9083-96e6-70acd85dcba9/AppIcon-prod-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg" alt="Mi FAMA" width="36" height="36" /> MiFama</h3>
 
 **Mobile Development Contributor**
 
@@ -108,24 +113,7 @@ Presentación y lanzamiento previstos para enero de 2027.
 
 [Instagram oficial](https://www.instagram.com/yosoy_026/) · [Colaborador: @WalterJiron](https://github.com/WalterJiron)
 
-## Colaboraciones
-
-He compartido experiencias de desarrollo y trabajo en equipo con [@Norma-Arauz](https://github.com/Norma-Arauz) y [@WalterJiron](https://github.com/WalterJiron), fortaleciendo la colaboración técnica y el aprendizaje continuo.
-
 ## Innovación y aprendizaje continuo
 
 Participo en iniciativas de innovación y colaboración tecnológica, incluyendo Hackathon Nicaragua, Rally Latinoamericano y actividades de la Red Nacional de Nicaragua, con el propósito de fortalecer mis competencias técnicas, trabajar en equipo y mantenerme actualizado sobre las tendencias del sector.
 
-## Formación complementaria
-
-- Desarrollo Backend con Java y Desarrollo Web con Django — CI Nicaragua.
-- UX Design y Marcos de Trabajo Ágiles — CI Nicaragua.
-- Python Essentials 1 & 2 — Cisco.
-- Full-Stack Development y Python AI Development — MIMO.
-- Creación de flujos con n8n y Agentes IA — CI Nicaragua.
-
-## Contacto
-
-Abierto a colaboraciones profesionales en desarrollo móvil, integración de servicios y soluciones digitales.
-
-[LinkedIn](https://linkedin.com/in/ricardo-alvarez-23261735) · [Correo profesional](mailto:ricardoantonio3660@gmail.com)
