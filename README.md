@@ -25,7 +25,7 @@ Especializado en desarrollo multiplataforma con Flutter y Android nativo, con ex
 - Integración de servicios bajo arquitecturas de microservicios.
 - Control de versiones con GitLab, distribución de versiones de prueba con Firebase y monitoreo mediante Google Analytics y Firebase Crashlytics.
 
-### Quality Assurance — 1 año y 5 meses aproximadamente
+### Quality Assurance
 
 - Diseño y ejecución de pruebas funcionales, de regresión, end-to-end y de estrés.
 - Automatización de pruebas web con Selenium y Python.
@@ -37,7 +37,7 @@ Especializado en desarrollo multiplataforma con Flutter y Android nativo, con ex
 ### Experiencia complementaria
 
 - Desarrollo web Full Stack freelance: aplicaciones web, integración de APIs y optimización de interfaces.
-- Mentoría universitaria durante cuatro años en programación y bases de datos.
+- Mentoría universitaria en programación y bases de datos.
 
 ## Stack tecnológico
 
