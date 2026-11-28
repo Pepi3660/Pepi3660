@@ -38,7 +38,7 @@ Especializado en desarrollo multiplataforma con Flutter y Android nativo, con ex
 ### Experiencia complementaria
 
 - Desarrollo web Full Stack freelance: aplicaciones web, integración de APIs y optimización de interfaces.
-- Mentoría universitaria en programación y bases de datos.
+- Mentoría universitaria en algoritmos, programación, bases de datos y gestión de proyectos.
 
 ## Stack tecnológico
 
