@@ -56,6 +56,10 @@ Especializado en desarrollo multiplataforma con Flutter y Android nativo, con ex
 
 REST APIs · Microservicios · Postman · apiDoc
 
+### Automatización de procesos
+
+[n8n](https://n8n.io/) · Automatización de flujos de trabajo e integración de servicios.
+
 ### Calidad de software
 
 Maestro · Selenium con Python · Pruebas funcionales y E2E
@@ -101,6 +105,12 @@ Lidero el equipo de desarrollo y participo activamente en la evolución tecnoló
 **Tecnologías:** Flutter · Dart · Android · iOS.
 
 [Instagram oficial de YoSoy](https://www.instagram.com/yosoy_026/)
+
+**Colaboración en el equipo:** [@WalterJiron](https://github.com/WalterJiron).
+
+## Colaboraciones
+
+He compartido experiencias de desarrollo y trabajo en equipo con [@Norma-Arauz](https://github.com/Norma-Arauz) y [@WalterJiron](https://github.com/WalterJiron), fortaleciendo la colaboración técnica y el aprendizaje continuo.
 
 ## Innovación y aprendizaje continuo
 
