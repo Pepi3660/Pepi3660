@@ -52,7 +52,7 @@ Especializado en desarrollo multiplataforma con Flutter y Android nativo, con ex
 
 ### Integración de servicios
 
-<p><img src="https://skillicons.dev/icons?i=postman" alt="Postman" /> &nbsp; <img src="https://icons-api.karaztherapy.ma/api/public/svg/logos/apidog.svg" alt="Apidog" title="Apidog" width="48" height="48" /></p>
+<p><img src="https://skillicons.dev/icons?i=postman" alt="Postman" /> &nbsp; <img src="./assets/icons/apidog.svg" alt="Apidog" title="Apidog" width="48" height="48" /></p>
 
 REST APIs · Microservicios
 
@@ -94,7 +94,7 @@ Evaluación UX/UI · Prototipado de interfaces · Diseño de flujos de usuario y
 
 ## Proyectos destacados
 
-<h3><img src="https://is4-ssl.mzstatic.com/image/thumb/Purple221/v4/8c/8c/b0/8c8cb003-31cc-9083-96e6-70acd85dcba9/AppIcon-prod-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg" alt="Mi FAMA" width="36" height="36" /> MiFama</h3>
+<h3><img src="./assets/icons/mifama.svg" alt="Mi FAMA" width="36" height="36" /> MiFama</h3>
 
 **Mobile Development Contributor**
 
@@ -102,7 +102,7 @@ Aplicación móvil orientada a facilitar el acceso a servicios financieros digit
 
 Participo en el desarrollo, mantenimiento y evolución del producto, contribuyendo a su modernización tecnológica y experiencia de usuario.
 
-### YoSoy
+<h3><img src="./assets/icons/yosoy.svg" alt="YoSoy" width="36" height="36" /> YoSoy</h3>
 
 **Team Lead & Mobile Developer**
 
