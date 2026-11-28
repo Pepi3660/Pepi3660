@@ -3,8 +3,7 @@
 <p align="center">Flutter · Native Android · Software Quality Engineering</p>
 <p align="center">Managua, Nicaragua</p>
 <p align="center">
-<a href="https://linkedin.com/in/ricardo-alvarez-23261735">LinkedIn</a> ·
-<a href="https://www.instagram.com/dev.richt/">Instagram</a> ·
+<a href="https://www.instagram.com/richt.dev/">Instagram</a> ·
 <a href="mailto:ralvarez3660@icloud.com">Contacto profesional</a>
 </p>
 
