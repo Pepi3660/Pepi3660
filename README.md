@@ -10,6 +10,8 @@
 
 ## Perfil profesional
 
+<img align="right" width="180" alt="Osito escribiendo en una computadora" title="Osito programador" src="https://c.tenor.com/GN73MKBawZYAAAAi/busy-cute.gif" />
+
 Profesional de ingeniería de sistemas enfocado en el desarrollo de aplicaciones móviles para Android e iOS, con experiencia en aseguramiento de la calidad de software y soluciones tecnológicas para el sector financiero.
 
 Especializado en desarrollo multiplataforma con Flutter y Android nativo, con experiencia complementaria en integración de servicios, automatización de pruebas, distribución y monitoreo de aplicaciones móviles.
