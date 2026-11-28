@@ -80,7 +80,6 @@ Pruebas funcionales · E2E · Regresión · Estrés
 
 <p><img src="https://skillicons.dev/icons?i=git,github,gitlab,docker" alt="Git, GitHub, GitLab y Docker" /> &nbsp; <img src="https://git-fork.com/images/logo.png" alt="Fork" title="Fork" width="48" height="48" /></p>
 
-CI/CD
 
 ### Bases de datos
 
