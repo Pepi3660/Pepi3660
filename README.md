@@ -1,88 +1,100 @@
 <h1 align="center">Ricardo Álvarez</h1>
-<p align="center"><strong>Software Developer · QA Automation Engineer · Technology Consultant</strong></p>
-<p align="center">Managua, Nicaragua · Colaboración remota</p>
+<p align="center"><strong>Mobile Software Developer</strong></p>
+<p align="center">Flutter · Native Android · Software Quality Engineering</p>
+<p align="center">Managua, Nicaragua</p>
 <p align="center">
 <a href="https://linkedin.com/in/ricardo-alvarez-23261735">LinkedIn</a> ·
 <a href="mailto:ricardoantonio3660@gmail.com">Contacto profesional</a>
 </p>
 
-## Sobre mí
+## Perfil profesional
 
-Profesional de ingeniería de sistemas especializado en desarrollo de software, aplicaciones móviles y aseguramiento de la calidad. Combino ingeniería, automatización y experiencia de usuario para construir soluciones digitales mantenibles, confiables y orientadas a necesidades reales.
+Profesional de ingeniería de sistemas enfocado en el desarrollo de aplicaciones móviles para Android e iOS, con experiencia en aseguramiento de la calidad de software y soluciones tecnológicas para el sector financiero.
 
-Cuento con experiencia en QA funcional y automatizado, desarrollo web Full Stack, Android nativo y Flutter, así como integración de APIs y automatización de procesos.
-
-## Servicios profesionales
-
-| Servicio | Soluciones |
-| --- | --- |
-| Desarrollo web | Landing pages, sitios corporativos, sistemas de gestión y aplicaciones web |
-| Desarrollo móvil | Aplicaciones Android e iOS con Flutter y desarrollo Android nativo |
-| QA y automatización | Pruebas funcionales, regresión, E2E y evaluación de calidad |
-| Integraciones | APIs REST, automatización de flujos e integración de servicios |
-| Consultoría tecnológica | Evaluación de soluciones existentes, prototipado y mejora de procesos |
-| Mentoría | Programación, bases de datos y buenas prácticas de desarrollo |
-
-¿Tienes un proyecto? [Conversemos sobre tus necesidades](mailto:ricardoantonio3660@gmail.com).
-
-## Proyectos seleccionados
-
-| Proyecto | Descripción | Tecnologías |
-| --- | --- | --- |
-| [Attendance Control System](https://github.com/Pepi3660/ATTENDANCE-CONTROL-UNHJSM) | Gestión académica, asistencia por QR, roles y reportes PDF/CSV | ASP.NET Core, EF Core, SQL Server |
-| [MythosApp](https://github.com/Pepi3660/MythosApp) | Aplicación educativa y cultural con contenido colaborativo y geolocalización | Flutter, Dart, Firebase |
-| [Project Django CI](https://github.com/Pepi3660/Project_Django_CI) | Base de desarrollo colaborativo con flujo de ramas e integración continua | Python, Django, Git |
-| [Fortify Force](https://github.com/Pepi3660/FortifyForce) | Proyecto presentado en el Día del Programador 2024 | Proyecto de innovación |
-
-Otros proyectos de mi trayectoria incluyen BioApp y Salud Directa.
+Actualmente formo parte del área de Innovación de FAMA S.A., donde participo en el desarrollo y evolución de aplicaciones móviles con Flutter. Mi trayectoria en QA me permite incorporar criterios de calidad, validación funcional y experiencia de usuario durante el desarrollo de productos digitales.
 
 ## Experiencia profesional
 
-**FAMA S.A. — Calidad de software y desarrollo móvil**
+### FAMA S.A. | Mobile Developer — Innovación
 
-- Diseño y ejecución de pruebas funcionales y de regresión.
-- Automatización de pruebas móviles con Maestro y prácticas de CI/CD.
-- Desarrollo Android nativo con Kotlin/Java y aplicaciones multiplataforma con Flutter.
+- Desarrollo y mantenimiento de aplicaciones multiplataforma con Flutter y Dart.
+- Experiencia en desarrollo Android nativo con Kotlin y Java.
+- Participación en procesos de migración y evolución de aplicaciones para Android e iOS.
+- Integración y validación de APIs REST con Postman y herramientas de documentación.
+- Colaboración con equipos de desarrollo en soluciones financieras y corporativas.
 
-**NextSite Inc — Full Stack Developer (Freelance)**
+**Productos en los que colaboro**
 
-- Desarrollo y mantenimiento de aplicaciones web.
-- Integración de APIs, optimización de interfaces y colaboración remota.
+| Aplicación | Enfoque |
+| --- | --- |
+| MiFama | Servicios financieros digitales y solicitudes de crédito orientadas al cliente. |
+| InnovaFama | Comunicación interna, campañas, beneficios y servicios para colaboradores. |
 
-**Mentoría universitaria**
+### FAMA S.A. | Quality Assurance — 1 año y 5 meses aproximadamente
 
-- Cuatro años de acompañamiento en programación, bases de datos y pensamiento lógico.
+- Diseño y ejecución de pruebas funcionales, de regresión, end-to-end y de estrés.
+- Automatización de pruebas web con Selenium y Python.
+- Implementación de Maestro para automatización de pruebas móviles.
+- Validación de APIs mediante Postman.
+- Participación en prácticas de integración continua y despliegue de software (CI/CD).
+- Validación funcional de soluciones financieras en procesos de crédito, pagos, remesas y cumplimiento normativo, incluyendo prevención de lavado de dinero y financiamiento del terrorismo.
+
+### Experiencia complementaria
+
+- Desarrollo web Full Stack freelance: aplicaciones web, integración de APIs y optimización de interfaces.
+- Mentoría universitaria durante cuatro años en programación y bases de datos.
 
 ## Stack tecnológico
 
-**Mobile:** Flutter · Dart · Kotlin · Java · Android Studio
+### Desarrollo móvil — Especialización principal
 
-**Web y backend:** JavaScript · TypeScript · React · Python · Django · C# · ASP.NET Core · PHP
+<p><img alt="Flutter, Dart, Kotlin y Java" src="https://skillicons.dev/icons?i=flutter,dart,kotlin,java" /></p>
 
-**QA y automatización:** Maestro · Selenium · Postman · Pruebas manuales y E2E · n8n
+- Flutter y Dart: desarrollo multiplataforma.
+- Kotlin y Java: desarrollo Android nativo.
 
-**Datos e infraestructura:** SQL Server · PostgreSQL · MySQL · Docker · Git · CI/CD
+### Desarrollo web — Experiencia complementaria
 
-<p>
-<img alt="Tecnologías de desarrollo" src="https://skillicons.dev/icons?i=flutter,dart,kotlin,java,js,ts,react,python,django,cs,dotnet,git,docker,postgres,mysql,postman,figma&perline=9" />
-</p>
+<p><img alt="JavaScript, C#, Python y PHP" src="https://skillicons.dev/icons?i=js,cs,python,php" /></p>
 
-## Formación y certificaciones
+### Calidad de software e integración
 
-- Python AI Development — MIMO
-- Full-Stack Development — MIMO
-- Python Essentials 1 & 2 — Cisco
-- Desarrollo Web con Django — CI Nicaragua
-- Desarrollo Backend con Java — CI Nicaragua
-- UX Design — CI Nicaragua
-- Marcos de Trabajo Ágiles — CI Nicaragua
-- Creación de flujos con n8n y Agentes IA — CI Nicaragua
+Maestro · Selenium con Python · Postman · apiDoc · REST APIs · Pruebas funcionales y E2E
 
-## Enfoque de trabajo
+### Entornos, control de versiones e infraestructura
 
-Análisis de necesidades → Diseño de solución → Desarrollo → Validación de calidad → Entrega y evolución.
+<p><img alt="Herramientas de desarrollo" src="https://skillicons.dev/icons?i=androidstudio,visualstudio,vscode,git,github,gitlab,docker" /></p>
 
----
+Android Studio · Xcode · Visual Studio · Visual Studio Code · Git · GitHub · GitLab · Docker · CI/CD
 
-<p align="center"><strong>Construyamos soluciones digitales que generen valor.</strong></p>
-<p align="center"><a href="mailto:ricardoantonio3660@gmail.com">Solicitar información o cotización</a></p>
+### Bases de datos
+
+<p><img alt="PostgreSQL" src="https://skillicons.dev/icons?i=postgres" /> <img alt="SQL Server" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" /></p>
+
+PostgreSQL · SQL Server
+
+### Experiencia de usuario y prototipado
+
+<p><img alt="Figma" src="https://skillicons.dev/icons?i=figma" /></p>
+
+Evaluación UX/UI · Prototipado de interfaces · Diseño de flujos de usuario
+
+## Colaboración e innovación
+
+**YoSoy** — Colaboración activa con el equipo de desarrollo de la aplicación.
+
+Participo en iniciativas de innovación y colaboración tecnológica, incluyendo Hackathon Nicaragua, Rally Latinoamericano y actividades de la Red Nacional de Nicaragua, con el propósito de fortalecer mis competencias técnicas, trabajar en equipo y mantenerme actualizado sobre las tendencias del sector.
+
+## Formación complementaria
+
+- Desarrollo Backend con Java y Desarrollo Web con Django — CI Nicaragua.
+- UX Design y Marcos de Trabajo Ágiles — CI Nicaragua.
+- Python Essentials 1 & 2 — Cisco.
+- Full-Stack Development y Python AI Development — MIMO.
+- Creación de flujos con n8n y Agentes IA — CI Nicaragua.
+
+## Contacto
+
+Abierto a colaboraciones profesionales en desarrollo móvil, integración de servicios y soluciones digitales.
+
+[LinkedIn](https://linkedin.com/in/ricardo-alvarez-23261735) · [Correo profesional](mailto:ricardoantonio3660@gmail.com)
