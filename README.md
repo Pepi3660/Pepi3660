@@ -15,6 +15,8 @@ Actualmente formo parte del área de Innovación de FAMA S.A., donde participo e
 
 ## Experiencia profesional
 
+**FAMA S.A. — Febrero de 2025 a la actualidad**
+
 ### FAMA S.A. | Mobile Developer — Innovación
 
 - Desarrollo y mantenimiento de aplicaciones multiplataforma con Flutter y Dart.
@@ -22,13 +24,6 @@ Actualmente formo parte del área de Innovación de FAMA S.A., donde participo e
 - Participación en procesos de migración y evolución de aplicaciones para Android e iOS.
 - Integración y validación de APIs REST con Postman y herramientas de documentación.
 - Colaboración con equipos de desarrollo en soluciones financieras y corporativas.
-
-**Productos en los que colaboro**
-
-| Aplicación | Enfoque |
-| --- | --- |
-| MiFama | Servicios financieros digitales y solicitudes de crédito orientadas al cliente. |
-| InnovaFama | Comunicación interna, campañas, beneficios y servicios para colaboradores. |
 
 ### FAMA S.A. | Quality Assurance — 1 año y 5 meses aproximadamente
 
@@ -79,9 +74,21 @@ PostgreSQL · SQL Server
 
 Evaluación UX/UI · Prototipado de interfaces · Diseño de flujos de usuario
 
-## Colaboración e innovación
+## Proyectos destacados
 
-**YoSoy** — Colaboración activa con el equipo de desarrollo de la aplicación.
+### MiFama
+
+Aplicación móvil de servicios financieros orientada al cliente. Participo en el desarrollo, mantenimiento y evolución del producto, integración de servicios y migración tecnológica para Android e iOS.
+
+**Tecnologías:** Flutter · Dart · REST APIs.
+
+### YoSoy
+
+Colaboración activa con el equipo de desarrollo de la aplicación. Lanzamiento previsto para enero de 2027.
+
+[Instagram oficial de YoSoy](https://www.instagram.com/yosoy_026/)
+
+## Innovación y aprendizaje continuo
 
 Participo en iniciativas de innovación y colaboración tecnológica, incluyendo Hackathon Nicaragua, Rally Latinoamericano y actividades de la Red Nacional de Nicaragua, con el propósito de fortalecer mis competencias técnicas, trabajar en equipo y mantenerme actualizado sobre las tendencias del sector.
 
