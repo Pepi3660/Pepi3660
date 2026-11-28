@@ -11,21 +11,21 @@
 
 Profesional de ingeniería de sistemas enfocado en el desarrollo de aplicaciones móviles para Android e iOS, con experiencia en aseguramiento de la calidad de software y soluciones tecnológicas para el sector financiero.
 
-Actualmente formo parte del área de Innovación de FAMA S.A., donde participo en el desarrollo y evolución de aplicaciones móviles con Flutter. Mi trayectoria en QA me permite incorporar criterios de calidad, validación funcional y experiencia de usuario durante el desarrollo de productos digitales.
+Especializado en desarrollo multiplataforma con Flutter y Android nativo, con experiencia complementaria en integración de servicios, automatización de pruebas, distribución y monitoreo de aplicaciones móviles.
 
 ## Experiencia profesional
 
-**FAMA S.A. — Febrero de 2025 a la actualidad**
-
-### FAMA S.A. | Mobile Developer — Innovación
+### Mobile Software Developer — Sector financiero
 
 - Desarrollo y mantenimiento de aplicaciones multiplataforma con Flutter y Dart.
 - Experiencia en desarrollo Android nativo con Kotlin y Java.
 - Participación en procesos de migración y evolución de aplicaciones para Android e iOS.
 - Integración y validación de APIs REST con Postman y herramientas de documentación.
-- Colaboración con equipos de desarrollo en soluciones financieras y corporativas.
+- Colaboración en soluciones financieras y corporativas.
+- Integración de servicios bajo arquitecturas de microservicios.
+- Control de versiones con GitLab, distribución de versiones de prueba con Firebase y monitoreo mediante Google Analytics y Firebase Crashlytics.
 
-### FAMA S.A. | Quality Assurance — 1 año y 5 meses aproximadamente
+### Quality Assurance — 1 año y 5 meses aproximadamente
 
 - Diseño y ejecución de pruebas funcionales, de regresión, end-to-end y de estrés.
 - Automatización de pruebas web con Selenium y Python.
@@ -52,9 +52,17 @@ Actualmente formo parte del área de Innovación de FAMA S.A., donde participo e
 
 <p><img alt="JavaScript, C#, Python y PHP" src="https://skillicons.dev/icons?i=js,cs,python,php" /></p>
 
-### Calidad de software e integración
+### Integración de servicios
 
-Maestro · Selenium con Python · Postman · apiDoc · REST APIs · Pruebas funcionales y E2E
+REST APIs · Microservicios · Postman · apiDoc
+
+### Calidad de software
+
+Maestro · Selenium con Python · Pruebas funcionales y E2E
+
+### Distribución y observabilidad móvil
+
+Firebase · Google Analytics · Firebase Crashlytics
 
 ### Entornos, control de versiones e infraestructura
 
@@ -84,7 +92,9 @@ Aplicación móvil de servicios financieros orientada al cliente. Participo en e
 
 ### YoSoy
 
-Colaboración activa con el equipo de desarrollo de la aplicación. Lanzamiento previsto para enero de 2027.
+Colaboración activa en el desarrollo y evolución de una aplicación móvil multiplataforma para Android e iOS. El producto cuenta con versiones de desarrollo y se encuentra en proceso de modernización, con presentación y lanzamiento previstos para enero de 2027.
+
+**Tecnologías:** Flutter · Dart.
 
 [Instagram oficial de YoSoy](https://www.instagram.com/yosoy_026/)
 
