@@ -92,9 +92,13 @@ Aplicación móvil de servicios financieros orientada al cliente. Participo en e
 
 ### YoSoy
 
-Colaboración activa en el desarrollo y evolución de una aplicación móvil multiplataforma para Android e iOS. El producto cuenta con versiones de desarrollo y se encuentra en proceso de modernización, con presentación y lanzamiento previstos para enero de 2027.
+**Team Lead & Mobile Developer**
 
-**Tecnologías:** Flutter · Dart.
+Aplicación móvil orientada al acompañamiento integral de las mujeres durante las distintas etapas de su vida, mediante una experiencia digital personalizada y centrada en sus necesidades.
+
+Lidero el equipo de desarrollo y participo activamente en la evolución tecnológica del producto, su modernización y mejora de la experiencia de usuario. Presentación y lanzamiento previstos para enero de 2027.
+
+**Tecnologías:** Flutter · Dart · Android · iOS.
 
 [Instagram oficial de YoSoy](https://www.instagram.com/yosoy_026/)
 
